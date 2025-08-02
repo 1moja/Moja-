@@ -1,0 +1,48 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fbeec1;
+    color: #1b1b1b;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #f76c5e;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.logo {
+    height: 100px;
+}
+
+.glow {
+    animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        filter: drop-shadow(0 0 10px #fff);
+    }
+    to {
+        filter: drop-shadow(0 0 20px #ff9d00);
+    }
+}
+
+main {
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+footer {
+    background-color: #444;
+    color: #f1f1f1;
+    text-align: center;
+    padding: 1rem;
+}
